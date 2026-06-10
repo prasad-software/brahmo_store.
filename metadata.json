@@ -1,0 +1,6 @@
+{
+  "name": "BRAHMO",
+  "description": "A high-fidelity Indian Court template generator and secured firm legal knowledge injection engine featuring criminal (BNS) and corporate (Companies Act) strategies.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
